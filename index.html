@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metric Fasteners 3D CAD Library (STEP AP214) — DIN 933, DIN 912, ISO 7380, DIN 934</title>
+  <meta name="description" content="Free open-source library of 17 ISO-10303-21 STEP AP214 3D CAD fastener models and Python engineering scripts maintained by Wenzhou Shuangpeng Standard Parts Co., Ltd.">
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --brand: #0b4f8c;
+      --brand-dark: #073763;
+      --accent: #0284c7;
+      --border: #dbe3ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+      color: #fff;
+      padding: 48px 20px 42px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header h1 { margin: 0 0 12px; font-size: 2rem; line-height: 1.25; }
+    header p { margin: 0 0 20px; max-width: 780px; color: #dbeafe; font-size: 1.05rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: #ffffff; color: var(--brand-dark); }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.45); color: #ffffff; }
+    main { padding: 32px 0 56px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .stat strong { display: block; font-size: 1.45rem; color: var(--brand); }
+    .stat span { color: var(--muted); font-size: 0.9rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .card h2 { margin-top: 0; font-size: 1.3rem; color: var(--brand-dark); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #f8fafc; color: var(--muted); font-weight: 600; }
+    a { color: var(--brand); }
+    code {
+      background: #eef2f7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    .table-wrap { overflow-x: auto; }
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .link-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: #f8fafc;
+    }
+    .link-box a { font-weight: 600; text-decoration: none; }
+    .link-box p { margin: 6px 0 0; font-size: 0.88rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Metric Fasteners 3D CAD Library (STEP AP214)</h1>
+      <p>17 lightweight, assembly-ready ISO-10303-21 STEP models (DIN 933, DIN 931, DIN 912, ISO 7380-1, DIN 934, ISO 4032, ISO 7089) plus Python parametric and export-packing scripts—open-sourced under MIT License by Shuangpeng Fasteners.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://shuangpengfasteners.com/fastener-weight-calculator">Open Online Weight &amp; 25kg Carton Calculator</a>
+        <a class="btn btn-outline" href="https://shuangpengfasteners.com/">Visit Shuangpeng Fasteners Official Site</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid" aria-label="Library overview">
+      <div class="stat"><strong>17 Models</strong><span>ISO-10303-21 STEP AP214 B-Rep solids</span></div>
+      <div class="stat"><strong>7 Standards</strong><span>DIN 933/931/912/934 &amp; ISO 4032/7089/7380</span></div>
+      <div class="stat"><strong>5–14 KB</strong><span>Fast assembly loading, zero thread mesh bloat</span></div>
+      <div class="stat"><strong>MIT License</strong><span>Free for commercial CAD &amp; OEM engineering</span></div>
+    </section>
+
+    <section class="card">
+      <h2>Complete 17-Part STEP Catalog</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Part ID</th>
+              <th>Standard</th>
+              <th>Category</th>
+              <th>Size</th>
+              <th>Wrench / Drive</th>
+              <th>Approx. Weight</th>
+              <th>STEP File</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>DIN933-M8x30</code></td><td>DIN 933 / ISO 4017</td><td>Hex Bolt (Full Thread)</td><td>M8 × 30</td><td>13 mm</td><td>15.2 g</td><td><a href="models/din-933-931-hex-bolts/DIN933_M8x30.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN933-M10x40</code></td><td>DIN 933</td><td>Hex Bolt (Full Thread)</td><td>M10 × 40</td><td>17 mm</td><td>32.8 g</td><td><a href="models/din-933-931-hex-bolts/DIN933_M10x40.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN933-M10x50</code></td><td>DIN 933</td><td>Hex Bolt (Full Thread)</td><td>M10 × 50</td><td>17 mm</td><td>38.9 g</td><td><a href="models/din-933-931-hex-bolts/DIN933_M10x50.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN933-M12x60</code></td><td>DIN 933</td><td>Hex Bolt (Full Thread)</td><td>M12 × 60</td><td>19 mm</td><td>64.5 g</td><td><a href="models/din-933-931-hex-bolts/DIN933_M12x60.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN931-M16x60</code></td><td>DIN 931 / ISO 4014</td><td>Hex Bolt (Partial Thread)</td><td>M16 × 60</td><td>24 mm</td><td>121.0 g</td><td><a href="models/din-933-931-hex-bolts/DIN931_M16x60.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN912-M6x20</code></td><td>DIN 912 / ISO 4762</td><td>Socket Head Cap Screw</td><td>M6 × 20</td><td>5 mm Hex</td><td>6.8 g</td><td><a href="models/din-912-socket-head-cap-screws/DIN912_M6x20.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN912-M8x30</code></td><td>DIN 912 / ISO 4762</td><td>Socket Head Cap Screw</td><td>M8 × 30</td><td>6 mm Hex</td><td>16.7 g</td><td><a href="models/din-912-socket-head-cap-screws/DIN912_M8x30.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN912-M10x40</code></td><td>DIN 912 / ISO 4762</td><td>Socket Head Cap Screw</td><td>M10 × 40</td><td>8 mm Hex</td><td>33.5 g</td><td><a href="models/din-912-socket-head-cap-screws/DIN912_M10x40.step" download>Download STEP</a></td></tr>
+            <tr><td><code>ISO7380-M6x20</code></td><td>ISO 7380-1</td><td>Button Head Socket Screw</td><td>M6 × 20</td><td>4 mm Hex</td><td>5.2 g</td><td><a href="models/iso-7380-button-head-screws/ISO7380_M6x20.step" download>Download STEP</a></td></tr>
+            <tr><td><code>ISO7380-M8x30</code></td><td>ISO 7380-1</td><td>Button Head Socket Screw</td><td>M8 × 30</td><td>5 mm Hex</td><td>13.1 g</td><td><a href="models/iso-7380-button-head-screws/ISO7380_M8x30.step" download>Download STEP</a></td></tr>
+            <tr><td><code>ISO7380-M10x40</code></td><td>ISO 7380-1</td><td>Button Head Socket Screw</td><td>M10 × 40</td><td>6 mm Hex</td><td>26.8 g</td><td><a href="models/iso-7380-button-head-screws/ISO7380_M10x40.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN934-M8</code></td><td>DIN 934</td><td>Hex Nut</td><td>M8</td><td>13 mm</td><td>5.1 g</td><td><a href="models/din-934-iso-7089-nuts-washers/DIN934_M8_nut.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN934-M10</code></td><td>DIN 934</td><td>Hex Nut</td><td>M10</td><td>17 mm</td><td>11.6 g</td><td><a href="models/din-934-iso-7089-nuts-washers/DIN934_M10_nut.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN934-M12</code></td><td>DIN 934</td><td>Hex Nut</td><td>M12</td><td>19 mm</td><td>17.3 g</td><td><a href="models/din-934-iso-7089-nuts-washers/DIN934_M12_nut.step" download>Download STEP</a></td></tr>
+            <tr><td><code>DIN934-M16</code></td><td>DIN 934</td><td>Hex Nut</td><td>M16</td><td>24 mm</td><td>33.3 g</td><td><a href="models/din-934-iso-7089-nuts-washers/DIN934_M16_nut.step" download>Download STEP</a></td></tr>
+            <tr><td><code>ISO4032-M10</code></td><td>ISO 4032</td><td>Hex Nut (Style 1)</td><td>M10</td><td>16 mm</td><td>10.6 g</td><td><a href="models/din-934-iso-7089-nuts-washers/ISO4032_M10_nut.step" download>Download STEP</a></td></tr>
+            <tr><td><code>ISO7089-M10</code></td><td>ISO 7089 / DIN 125-A</td><td>Flat Washer</td><td>M10</td><td>10.5 mm ID</td><td>4.1 g</td><td><a href="models/din-934-iso-7089-nuts-washers/ISO7089_M10_washer.step" download>Download STEP</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Engineering References &amp; Manufacturing Resources</h2>
+      <div class="links-grid">
+        <div class="link-box">
+          <a href="https://shuangpengfasteners.com/fastener-weight-calculator">Metric Fastener Weight &amp; 25kg Carton Calculator</a>
+          <p>Calculate exact per-1,000-piece weight, export cartons, and multi-item fastener BOMs online.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://shuangpengfasteners.com/din-933-vs-iso-4017">DIN 933 vs ISO 4017 Dimensional Guide</a>
+          <p>Avoid wrench-size mismatches across M10, M12, M14, and M22 hex bolts in global sourcing.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://shuangpengfasteners.com/socket-head-screws">DIN 912 / ISO 4762 Socket Head Cap Screws</a>
+          <p>Full metric specification charts (M3–M24) in carbon steel and alloy steel Grades 8.8, 10.9 &amp; 12.9.</p>
+        </div>
+        <div class="link-box">
+          <a href="https://shuangpengfasteners.com/custom-fasteners">Custom Fasteners per Drawing (Cold Heading &amp; CNC)</a>
+          <p>Factory-direct OEM manufacturing from Wenzhou Shuangpeng Standard Parts Co., Ltd., MOQ 1,000 pcs.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Maintained by <a href="https://shuangpengfasteners.com/">Wenzhou Shuangpeng Standard Parts Co., Ltd. (Shuangpeng Fasteners)</a> · No. 3451, Binhai 3rd Road, Haicheng Street, Longwan District, Wenzhou, Zhejiang 325055, China · Email: sales@shuangpengfasteners.com
+    </div>
+  </footer>
+</body>
+</html>
+
