@@ -1,0 +1,18 @@
+part_id,standard,iso_equivalent,category,thread_size,pitch_mm,length_mm,wrench_or_drive_mm,head_or_nut_height_mm,outer_diameter_mm,approx_weight_g_carbon_steel,step_file_path
+DIN933-M8x30,DIN 933,ISO 4017,Hex Bolt (Full Thread),M8,1.25,30,13,5.3,,15.2,models/din-933-931-hex-bolts/DIN933_M8x30.step
+DIN933-M10x40,DIN 933,ISO 4017*,Hex Bolt (Full Thread),M10,1.50,40,17,6.4,,32.8,models/din-933-931-hex-bolts/DIN933_M10x40.step
+DIN933-M10x50,DIN 933,ISO 4017*,Hex Bolt (Full Thread),M10,1.50,50,17,6.4,,38.9,models/din-933-931-hex-bolts/DIN933_M10x50.step
+DIN933-M12x60,DIN 933,ISO 4017*,Hex Bolt (Full Thread),M12,1.75,60,19,7.5,,64.5,models/din-933-931-hex-bolts/DIN933_M12x60.step
+DIN931-M16x60,DIN 931,ISO 4014,Hex Bolt (Partial Thread),M16,2.00,60,24,10.0,,121.0,models/din-933-931-hex-bolts/DIN931_M16x60.step
+DIN912-M6x20,DIN 912,ISO 4762,Socket Head Cap Screw,M6,1.00,20,5,6.0,10.0,6.8,models/din-912-socket-head-cap-screws/DIN912_M6x20.step
+DIN912-M8x30,DIN 912,ISO 4762,Socket Head Cap Screw,M8,1.25,30,6,8.0,13.0,16.7,models/din-912-socket-head-cap-screws/DIN912_M8x30.step
+DIN912-M10x40,DIN 912,ISO 4762,Socket Head Cap Screw,M10,1.50,40,8,10.0,16.0,33.5,models/din-912-socket-head-cap-screws/DIN912_M10x40.step
+ISO7380-M6x20,ISO 7380-1,ISO 7380-1,Button Head Socket Screw,M6,1.00,20,4,3.3,10.5,5.2,models/iso-7380-button-head-screws/ISO7380_M6x20.step
+ISO7380-M8x30,ISO 7380-1,ISO 7380-1,Button Head Socket Screw,M8,1.25,30,5,4.4,14.0,13.1,models/iso-7380-button-head-screws/ISO7380_M8x30.step
+ISO7380-M10x40,ISO 7380-1,ISO 7380-1,Button Head Socket Screw,M10,1.50,40,6,5.5,17.5,26.8,models/iso-7380-button-head-screws/ISO7380_M10x40.step
+DIN934-M8,DIN 934,ISO 4032,Hex Nut,M8,1.25,,13,6.5,,5.1,models/din-934-iso-7089-nuts-washers/DIN934_M8_nut.step
+DIN934-M10,DIN 934,ISO 4032*,Hex Nut,M10,1.50,,17,8.0,,11.6,models/din-934-iso-7089-nuts-washers/DIN934_M10_nut.step
+DIN934-M12,DIN 934,ISO 4032*,Hex Nut,M12,1.75,,19,10.0,,17.3,models/din-934-iso-7089-nuts-washers/DIN934_M12_nut.step
+DIN934-M16,DIN 934,ISO 4032,Hex Nut,M16,2.00,,24,13.0,,33.3,models/din-934-iso-7089-nuts-washers/DIN934_M16_nut.step
+ISO4032-M10,ISO 4032,ISO 4032,Hex Nut (Style 1),M10,1.50,,16,8.4,,10.6,models/din-934-iso-7089-nuts-washers/ISO4032_M10_nut.step
+ISO7089-M10,ISO 7089,DIN 125-A,Flat Washer,M10,,,10.5 ID,2.0,20.0,4.1,models/din-934-iso-7089-nuts-washers/ISO7089_M10_washer.step
